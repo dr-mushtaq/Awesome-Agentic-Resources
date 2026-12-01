@@ -407,6 +407,11 @@ agentic-ai/
 | No. | Website | Description | Status |
 |---|---|---|---|
 | 1 | [AI Agents for Beginners · Microsoft](https://notebook.google.com/notebook/887dda38-93d4-48ca-8070-9500ef8a4075) | Learning path for AI and LLM development | Pending |
+| 2 | [MCP for Beginners · Microsoft](https://notebook.google.com/notebook/e0f74bec-0870-4d7a-833b-683b7b2c1579) | Learning path for AI and LLM development | Pending |
+| 3 | [OpenAI Cookbook](https://notebook.google.com/notebook/e974a598-4e3a-463e-ab03-d8b6781e395b) | Learning path for AI and LLM development | Pending |
+| 4 | [Course Agentic AI by Dr Mushtaq](https://notebook.google.com/notebook/4b023ff1-7014-45a3-a7ae-6c401db4d9cd) | Learning path for AI and LLM development | Pending |
+
+
 
 </details>
 
