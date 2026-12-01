@@ -401,6 +401,15 @@ agentic-ai/
 
 </details>
 
+<details>
+<summary><h2>Notbook llm</h2></summary>
+
+| No. | Website | Description | Status |
+|---|---|---|---|
+| 1 | [AI Agents for Beginners · Microsoft](https://notebook.google.com/notebook/887dda38-93d4-48ca-8070-9500ef8a4075) | Learning path for AI and LLM development | Pending |
+
+</details>
+
 ---
 
 ## 🙌 Contributing
