@@ -357,6 +357,7 @@ agentic-ai/
 | 2 | [LLM Engineering Learning Path for 2027](https://amanxai.com/2026/11/09/llm-engineering-learning-path-for-2027/?fbclid=IwY2xjawVez65leHRuA2FlbQIxMQBwZG9mAXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR8wdFygYnYpD9TElgfZoITtqyixeyUialD3an4y015Kt8Qvsh9eJ1TMr70rWg_aem_hGjjCOJFixF1SCrE51Ut8g) | Learning path for AI and LLM development | Pending |
 | 2 | [How I’d Learn Agentic AI in 2027 if I had to start over](https://danicasimic.substack.com/p/how-id-learn-agentic-ai-in-2027-if?utm_source=share&utm_medium=android&r=f2squ) | Learning path for AI and LLM development | Pending 
 | 2 | [12 Courses to Master LLM Engineering](https://amanxai.com/2026/11/23/12-courses-to-master-llm-engineering/?fbclid=IwY2xjawV1PRxleHRuA2FlbQIxMQBwZG9mAXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR8GIypqwF20yz2Od-EtcF8FEcuV6H58sfeIQviq0LZBmC9QJznwapMD-SrSsw_aem_HPEhB-DAOsX0MemzNePU_w) | Learning path for AI and LLM development | Pending |
+| 2 | [Learn AI by Building Small Projects](https://github.com/dr-mushtaq/Awesome-Agentic-Resources/blob/main/Books/Learn%20AI%20by%20Building%20Small%20Projects.md) | Learning path for AI and LLM development | Pending |
 
 
 </details>
