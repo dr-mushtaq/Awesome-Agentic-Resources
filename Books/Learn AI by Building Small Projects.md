@@ -11,15 +11,15 @@ Choose one task you repeat every week. It could be meeting notes, a weekly updat
 
 Write down the current steps. Then design a small AI supported version with a clear input, expected output, and human review step.
 
-Project 2: Build a safe AI research assistant
-Learn from
-AI Fluency: Framework & Foundations helps you think about communication, judgment, and responsible use when working with AI.
+# Project 2: Build a safe AI research assistant
+## Learn from
+[AI Fluency: Framework & Foundations](https://academy.claude.com/help/skilljar?from=ai-fluency-framework-foundations) helps you think about communication, judgment, and responsible use when working with AI.
 
-Introduction to Generative AI and Agents explains how AI can assist with questions and tasks.
+[Introduction to Generative AI and Agents](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/) explains how AI can assist with questions and tasks.
 
-Ethical Considerations for Generative AI covers transparency, accountability, fairness, and risks in inputs and outputs.
+[Ethical Considerations for Generative AI](https://www.ibm.com/account/reg/us-en/signup?formid=urx-54369) covers transparency, accountability, fairness, and risks in inputs and outputs.
 
-What to build
+## What to build
 Create a research checklist that tells the AI what source material it can use, how to separate facts from assumptions, and how to flag claims that need verification.
 
 Do not treat the first answer as final. Ask for a list of uncertain statements and check them yourself.
