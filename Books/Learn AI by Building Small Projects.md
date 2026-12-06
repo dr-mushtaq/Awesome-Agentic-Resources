@@ -1,12 +1,12 @@
-Project 1: Build a better daily workflow
-Learn from
-Claude 101 teaches the everyday foundation for working with Claude, including clearer instructions and useful context.
+# Project 1: Build a better daily workflow
+## Learn from
+[Claude 101](https://academy.claude.com/help/skilljar?from=claude-101) teaches the everyday foundation for working with Claude, including clearer instructions and useful context.
 
-Apply AI at Work connects AI to recurring work tasks and practical workflows. Look for the “Apply AI at Work” section on OpenAI Academy’s official courses page.
+[Apply AI at Work connects](https://academy.openai.com/pages/courses) AI to recurring work tasks and practical workflows. Look for the “Apply AI at Work” section on OpenAI Academy’s official courses page.
 
-AI Power Ups for Google Workspace shows how AI can support common document, email, and productivity tasks.
+[AI Power Ups for Google Workspace](https://grow.google/ai/) shows how AI can support common document, email, and productivity tasks.
 
-What to build
+## What to build
 Choose one task you repeat every week. It could be meeting notes, a weekly update, a first draft, or a research summary.
 
 Write down the current steps. Then design a small AI supported version with a clear input, expected output, and human review step.
