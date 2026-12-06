@@ -39,18 +39,18 @@ Define what the chatbot should answer, what it should refuse, and when it should
 
 # Project 4: Explore image and multimodal AI
 # Learn from
-Introduction to AI Image Generation introduces the concepts behind image generation.
+[Introduction to AI Image Generation](https://www.skills.google/paths/183/course_templates/541?utm_source=ai.google&utm_medium=referral) introduces the concepts behind image generation.
 
-Generative AI Explained gives a foundation for understanding generative systems. Use NVIDIA’s official free self paced course catalog and search for the course title.
+[Generative AI Explained](https://www.nvidia.com/en-us/training/self-paced-courses/#free) gives a foundation for understanding generative systems. Use NVIDIA’s official free self paced course catalog and search for the course title.
 
-Building AI Agents with Multimodal Models explores AI systems that work with more than one kind of input.
+[Building AI Agents with Multimodal Models](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+C-FX-17+V1) explores AI systems that work with more than one kind of input.
 
-What to build
+## What to build
 Create a small visual brief for a product, lesson, or social post. Write the subject, setting, mood, composition, aspect ratio, text requirements, and quality checks.
 
 Review the result for unwanted changes to people, products, logos, text, materials, and proportions.
 
-Project 5: Build your AI foundations
+# Project 5: Build your AI foundations
 Learn from
 Introduction to Generative AI explains the basic idea of generative AI and how it differs from traditional machine learning.
 
