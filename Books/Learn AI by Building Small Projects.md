@@ -52,18 +52,18 @@ Review the result for unwanted changes to people, products, logos, text, materia
 
 # Project 5: Build your AI foundations
 Learn from
-Introduction to Generative AI explains the basic idea of generative AI and how it differs from traditional machine learning.
+[Introduction to Generative AI](https://www.skills.google/paths/118/course_templates/536) explains the basic idea of generative AI and how it differs from traditional machine learning.
 
-Introduction to AI concepts introduces foundational AI ideas and responsible AI practices.
+[Introduction to AI concepts](https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/) introduces foundational AI ideas and responsible AI practices.
 
-Getting Started with Generative AI covers generative AI, large language models, examples, and ethical considerations.
+[Getting Started with Generative AI](https://www.ibm.com/account/reg/us-en/signup?formid=urx-54369) covers generative AI, large language models, examples, and ethical considerations.
 
-What to build
+# What to build
 Create a one page AI glossary in your own words. Include terms such as model, prompt, context, output, evaluation, hallucination, agent, and responsible AI.
 
 Add one example for each term. Explaining a concept simply is a strong test of understanding.
 
-Project 6: Build technical AI skills
+# Project 6: Build technical AI skills
 Learn from
 Claude Code 101 introduces developers to Claude Code and AI assisted coding workflows.
 
