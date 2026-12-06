@@ -64,14 +64,15 @@ Create a one page AI glossary in your own words. Include terms such as model, pr
 Add one example for each term. Explaining a concept simply is a strong test of understanding.
 
 # Project 6: Build technical AI skills
-Learn from
-Claude Code 101 introduces developers to Claude Code and AI assisted coding workflows.
+# Learn from
 
-Agents and Workflows explores repeatable systems for multi step tasks. Look for the Agents and Workflows course on OpenAI Academy’s official courses page.
+[Claude Code 101](https://academy.claude.com/help/skilljar?from=claude-code-101)introduces developers to Claude Code and AI assisted coding workflows.
 
-Azure AI Fundamentals learning resources provides beginner and technical learning paths across Microsoft AI topics.
+[Agents and Workflows](https://academy.openai.com/pages/courses) explores repeatable systems for multi step tasks. Look for the Agents and Workflows course on OpenAI Academy’s official courses page.
 
-What to build
+[Azure AI Fundamentals learning resources](https://learn.microsoft.com/en-us/ai/?tabs=business-technical-leader) provides beginner and technical learning paths across Microsoft AI topics.
+
+# What to build
 Create a small developer workflow that includes a clear task, a test, an evaluation step, and a review checklist.
 
 Keep the scope narrow. The goal is not to remove human oversight. The goal is to make the development process clearer and easier to inspect.
