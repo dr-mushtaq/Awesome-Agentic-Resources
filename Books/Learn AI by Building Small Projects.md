@@ -24,21 +24,21 @@ Create a research checklist that tells the AI what source material it can use, h
 
 Do not treat the first answer as final. Ask for a list of uncertain statements and check them yourself.
 
-Project 3: Build a simple chatbot app
-Learn from
-Generative AI for Beginners provides an 18 lesson introduction to building generative AI applications.
+# Project 3: Build a simple chatbot app
+## Learn from
+[Generative AI for Beginners](https://learn.microsoft.com/en-us/shows/generative-ai-for-beginners/) provides an 18 lesson introduction to building generative AI applications.
 
-Introduction to Large Language Models explains the technology behind many text based AI systems.
+[Introduction to Large Language Models](https://www.skills.google/course_templates/539?utm_source=ai.google&utm_medium=referral) explains the technology behind many text based AI systems.
 
-Build with AI covers the process of designing, building, evaluating, and deploying AI solutions. Look for the “Build with AI” section on OpenAI Academy’s official courses page.
+[Build with AI](https://academy.openai.com/pages/courses) covers the process of designing, building, evaluating, and deploying AI solutions. Look for the “Build with AI” section on OpenAI Academy’s official courses page.
 
-What to build
+## What to build
 Start with a narrow use case. A small internal FAQ assistant or study helper is easier to test than a chatbot that tries to answer everything.
 
 Define what the chatbot should answer, what it should refuse, and when it should ask a human for help.
 
-Project 4: Explore image and multimodal AI
-Learn from
+# Project 4: Explore image and multimodal AI
+# Learn from
 Introduction to AI Image Generation introduces the concepts behind image generation.
 
 Generative AI Explained gives a foundation for understanding generative systems. Use NVIDIA’s official free self paced course catalog and search for the course title.
