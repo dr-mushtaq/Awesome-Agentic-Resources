@@ -401,6 +401,7 @@ agentic-ai/
 | No. | Website | Description | Status |
 |---|---|---|---|
 | 1 | [Build Your First AI AGENT (Basics)!](https://learneasyai.substack.com/p/build-your-first-ai-agent-basics?utm_source=share&utm_medium=android&r=f2squ) | Learning path for AI and LLM development | Pending |
+| 2 | [How to Run Claude Code and Codex Together (Orkas)](https://orkas.ai/blog/claude-code-codex-together/?source=gh_agenticresources) | A practical walkthrough of separate terminals, a desktop orchestrator, and the Codex plugin for Claude Code. | Pending |
 
 </details>
 
