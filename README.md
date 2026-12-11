@@ -514,8 +514,24 @@ print("Start learning and building Agentic AI")
 
 ---
 
-## 🙏 Special Thanks
 
-Special thanks to all students, reviewers, contributors, and AI learners who help improve this repository.
 
-Together, we can make this a useful learning hub for Agentic AI.
+  ## License
+
+  This project is licensed under the MIT License - see the LICENSE file for details.
+
+  All source code and educational material in this repository are released under the MIT License.
+
+
+
+## **✨Top Contributors**
+We would love your help in making this repository even better! If you know of an amazing AI course that isn't listed here, or if you have any suggestions for improvement in any course content, feel free to open an issue or submit a course contribution request.
+
+                       Together, let's make this the best AI learning hub website! 🚀
+
+Thanks goes to these Wonderful People. Contributions of any kind are welcome!🚀
+
+<a href="https://github.com/dr-mushtaq/Awesome-Agentic-Resources/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=dr-mushtaq/Awesome-Agentic-Resources" />
+</a>
+
