@@ -479,10 +479,6 @@ Then open a pull request from GitHub.
 
 🔗 [YouTube Channel](https://www.youtube.com/@coursesteach-mv5si/videos)
 
-🔗 [Substack Blogs](https://substack.com/@coursesteach)
-
-🔗 [Facebook](https://www.facebook.com/CourseTeach)
-
 🔗 [LinkedIn](https://www.linkedin.com/company/90909828/admin/page-posts/published/)
 
 📬 Need help? Connect with us on WhatsApp or through the community links above.
