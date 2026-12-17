@@ -282,9 +282,10 @@ agentic-ai/
 | 5 | [Kaggle x Google 5-Day AI Agents Intensive](https://www.kaggle.com/learn-guide/5-day-agents)| Learn agent collaboration patterns | Pending |
 | 5 | [Introduction to LangGraph (LangChain Academy)](https://academy.langchain.com/courses/intro-to-langgraph)| Learn agent collaboration patterns | Pending |
 | 5 | [Anthropic Academy)](https://anthropic.skilljar.com/)| Learn agent collaboration patterns | Pending |
+| 5 | [Agentic AI using LangGraph by by CampusX](https://www.youtube.com/playlist?list=PLKnIA16_RmvYsvB8qkUQuJmJNuiCUJFPL)| Learn agent collaboration patterns | Pending |
 | 5 | [Hugging Face MCP Course](https://huggingface.co/learn/mcp-course/unit0/introduction)| Learn agent collaboration patterns | Pending |
 | 5 | [MCP for Beginners (by Microsoft)](https://github.com/microsoft/mcp-for-beginners)| Learn agent collaboration patterns | Pending |
-| 5 | LangGraph Complete Course for Beginners (by freeCodeCamp)](https://www.youtube.com/watch?v=jGg_1h0qzaM)| Learn agent collaboration patterns | Pending |
+| 5 | LangGraph Complete Course for Beginners by freeCodeCamp](https://www.youtube.com/watch?v=jGg_1h0qzaM)| Learn agent collaboration patterns | Pending |
 | 5 | [Anthropic Courses (on GitHub)](https://github.com/anthropics/courses)| Learn agent collaboration patterns | Pending |
 | 5 | [ Kaggle x Google 5-Day Gen AI Intensive](https://www.kaggle.com/learn-guide/5-day-genai)| Learn agent collaboration patterns | Pending |
 | 5 | [MCP for Beginners (by Microsoft)](https://github.com/microsoft/mcp-for-beginners)| Learn agent collaboration patterns | Pending |
@@ -402,6 +403,16 @@ agentic-ai/
 |---|---|---|---|
 | 1 | [Build Your First AI AGENT (Basics)!](https://learneasyai.substack.com/p/build-your-first-ai-agent-basics?utm_source=share&utm_medium=android&r=f2squ) | Learning path for AI and LLM development | Pending |
 | 2 | [How to Run Claude Code and Codex Together (Orkas)](https://orkas.ai/blog/claude-code-codex-together/?source=gh_agenticresources) | A practical walkthrough of separate terminals, a desktop orchestrator, and the Codex plugin for Claude Code. | Pending |
+| 1 | [Clear Roadmap Regarding Agentic AI](https://lnkd.in/g7-h_99s) | 974K |
+| 2 | [Difference Between Generative AI vs Agentic AI](https://lnkd.in/gVxqD6ts) | 232K |
+| 3 | [What Is Agentic AI? What It Is and How It Works](https://lnkd.in/gH77R4e7) | 191K |
+| 4 | [Difference Between LangChain vs LangGraph](https://lnkd.in/g2-rkmCi) | 218K |
+| 5 | [Core Concepts of LangGraph (Nodes, Edges, State)](https://lnkd.in/gCZy_DDj) | 194K |
+| 6 | [What Are Sequential Workflows? How Do They Work?](https://lnkd.in/gGs7iEEA) | 167K |
+| 7 | [Impact of Parallel Workflows in Agentic AI](https://lnkd.in/g4M-s3Gq) | 132K |
+| 8 | [Build a Chatbot Project Using LangGraph](https://lnkd.in/gy_hF7KM) | 127K |
+| 9 | [LangSmith Crash Course (Important Notes)](https://lnkd.in/gE7P6jQv) | 151K |
+| 10 | [How Does Long-Term Memory Help in LangGraph?](https://lnkd.in/gRwAnymq) | 139K |
 
 </details>
 
