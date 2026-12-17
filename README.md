@@ -262,6 +262,7 @@ agentic-ai/
 | 7 | [CS336 Language Modeling from Scratch](https://cs336.stanford.edu/) | Gain hands-on experience building language models from scratch, covering data processing, model architecture, training, optimization, scaling, and evaluation. | Pending |
 | 8 | [CS 329Z: Engineering AI Agents](https://cs329z.stanford.edu/) | Learn efficient deep learning techniques, model compression, quantization, hardware-aware optimization, and deploying machine learning models on resource-constrained devices. | Pending |
 | 1 | [AI Agents Course by Hugging Face](https://huggingface.co/learn/agents-course/unit0/introduction) | Beginner-friendly introduction to agents | Pending |
+| 1 | [CMU 11-768, AI Agents: Fall 2026](https://www.youtube.com/playlist?list=PLSN0qpDfUvTM) | Beginner-friendly introduction to agents | Pending |
 | 1 | [Evaluating AI Agents](https://www.deeplearning.ai/courses/evaluating-ai-agents) | Learn about tracing, evaluation, debugging, and analyzing agent failures. | Pending |
 | 1 | [A2A: The Agent2Agent Protocol](https://www.deeplearning.ai/courses/a2a-the-agent2agent-protocol) | Learn how AI agents can communicate and collaborate across systems. | Pending |
 | 1 | [ AI Coding Workflows: Cloud → Local](https://www.deeplearning.ai/courses/ai-coding-workflows-from-cloud-to-local) |Understand practical coding-agent workflows across local and cloud environments. | Pending |
